@@ -15,7 +15,7 @@ st.set_page_config(
 # ---------------------------------------------------------
 # Database Loading
 # ---------------------------------------------------------
-DB_PATH = Path(__file__).parent / "hospital_data.db"
+DB_PATH = Path(__file__).resolve().parent / "hospital_data.db"
 
 @st.cache_data
 def load_all_data():
